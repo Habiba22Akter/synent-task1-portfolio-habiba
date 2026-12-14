@@ -676,3 +676,57 @@ a:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
+
+/* =========================
+   Resume Buttons
+========================= */
+
+.resume-btn,
+.resume-download-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.resume-btn {
+    background: var(--dark);
+    color: var(--white);
+    border: 1px solid var(--dark);
+}
+
+.resume-btn:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.resume-download-btn {
+    background: transparent;
+    color: var(--primary-dark);
+    border: 1px solid var(--primary);
+}
+
+.resume-download-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .resume-btn,
+    .resume-download-btn {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+}

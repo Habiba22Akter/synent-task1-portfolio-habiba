@@ -11,8 +11,8 @@
 }
 
 :root {
-    --primary: #33b0c0;
-    --primary-dark: #4be8e3;
+    --primary: #6c63ff;
+    --primary-dark: #554be8;
     --dark: #17172b;
     --text: #55556b;
     --light: #f6f6ff;
@@ -191,7 +191,7 @@ a {
     width: 250px;
     height: 250px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #33b0c0, #a49eff);
+    background: linear-gradient(135deg, #6c63ff, #a49eff);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -378,7 +378,7 @@ a {
 }
 
 .footer a {
-    color: #4cafc8;
+    color: #aaa5ff;
     font-size: 14px;
 }
 
